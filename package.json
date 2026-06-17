@@ -1,0 +1,19 @@
+{
+  "name": "hidden-wheels",
+  "version": "1.0.0",
+  "description": "A free, static, browser-based multiplayer 3D find-and-race game. No backend — WebRTC P2P via Trystero.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.169.0",
+    "trystero": "^0.20.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
